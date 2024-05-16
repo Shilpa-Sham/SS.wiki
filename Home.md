@@ -1,1 +1,3 @@
-Welcome to the SS wiki!
+Welcome to the SS wiki! 
+
+Thank you for visiting!!
